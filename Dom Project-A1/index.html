@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <main>
+        <div id="dashbord">
+            <div class="top-nav">
+                <div class="nav-logs">
+                    <h1>Dashbord</h1>
+                    <p>Mange your task get thing done</p>
+                </div>
+                <div class="nav-items">
+                    <div class="search">
+                        <input type="search" placeholder="Search Task">
+                        <button id="searchbtn"><i class="ri-search-2-line"></i></button>
+                    </div>
+                    <button id="add-task">+ Add task</button>
+                </div>
+            </div>
+
+
+
+            <div class="left-div">
+                <h1>Tasks Details</h1>
+         
+                <div id="tasks-details-show">
+                    <div class="same-show">
+                  
+                        <h4>Total Task</h4>
+                        <p class="one">0</p>
+                    </div>
+                    <div class="same-show">
+                        <h4>Pending Task</h4>
+                        <p class="two">0</p>
+                    </div>
+                    <div class="same-show">
+                        <h4 >Progres Task</h4>
+                        <p class="three">0</p>
+                    </div>
+                    <div class="same-show">
+                        <h4 >Completed Task</h4>
+                        <p class="four">0</p>
+                    </div>
+                
+                </div>
+                <div class="left-image">
+                    <img src="assert/one.png" alt="">
+                </div>
+            </div>
+
+       
+
+            <div class="todo-detail">
+                <div class="box one-box">
+                    <div class="top-heading">
+                        <p>Total taks</p>
+                    </div>
+                    <div class="num">
+                        <h1 id="box1count">0</h1>
+                    </div>
+                    <div class="butns">
+                        <button id="totaltask">Total task</button>
+                    </div>
+                </div>
+                <div class="box ">
+                    <div class="top-heading">
+                        <p >Progress tasks</p>
+                    </div>
+                    <div class="num ">
+                        <h1 id="box2count">0</h1>
+                    </div>
+                    <div class="butns">
+                        <button id="progtask">Progres</button>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="top-heading">
+                        <p>Pandding tasks</p>
+                    </div>
+                    <div class="num">
+                        <h1 id="box3count">0</h1>
+                    </div>
+                    <div class="butns">
+                        <button id="pandtask">Padding tasks</button>
+                    </div>
+                </div>
+                <div class="box">
+                    <div class="top-heading">
+                        <p>Total Completed Task</p>
+                    </div>
+                    <div class="num">
+                        <h1 id="box4count">0</h1>
+                    </div>
+                    <div class="butns">
+                        <button id="priotasks">Done task</button>
+                    </div>
+                </div>
+            </div>
+            <div class="todo-container">
+                <div class="todo-hading">
+                    <div>
+                        <h1>Todo List</h1>
+                        <p>Overview of your task</p>
+                    </div>
+                    <div class="clearbtn">
+                        <button id="clear">Clear All Tasks</button>
+                    </div>
+                </div>
+
+
+                <div class="todo-list">
+
+                    <!-- <div class="todo-task">
+
+                        <div class="todo-titel">
+                            <h1>task name</h1>
+                            <p>kon sa task karna hai</p>
+                            <div class="todo-levels">
+                                <div class="levels">highe</div>
+                                <div class="pur">Deylopment</div>
+                            </div>
+                        </div>
+                        <div class="todo-action">
+                            <div class="date-status">
+                                <p>23/3/2006</p>
+                                <h2>panding</h2>
+                            </div>
+                            <div class="edit-delete">
+                                <button id="done">Done</button>
+                                <button id="edit">edit</button>
+                                <button id="delete">delete</button>
+                            </div>
+                        </div>
+
+                    </div> -->
+
+                </div>
+
+
+
+            </div>
+
+
+            <div class="form">
+                <div class="close">
+                    <h1 id="close">X</h1>
+                </div>
+
+                <form action="">
+                    <h1>Add task</h1>
+                    <input type="text" id="task-title" placeholder="Enter a task titel">
+                    <input type="text" id="task-detail" placeholder="Enter a detail task">
+                    <div class="menu">
+                        <select name="names" id="prio">
+                            <option value="highe">Highe</option>
+                            <option value="medium">Medium</option>
+                            <option value="low">low</option>
+                        </select>
+                        <select name="pur" id="pur">
+                            <option value="study">study</option>
+                            <option value="health">Health</option>
+                            <option value="personal">Personal</option>
+                            <option value="devlop">Devlopment</option>
+                        </select>
+
+                    </div>
+                    <button id="add"> Add Task</button>
+                </form>
+
+            </div>
+
+            <div class="warning">
+                <div class="warningshow">
+                    <p>Do you want to Clear all taks</p>
+                    <div class="wearingbtnw">
+                        <button id="ok">Yes</button>
+                        <button id="no">No</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
