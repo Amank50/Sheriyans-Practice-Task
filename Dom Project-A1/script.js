@@ -302,7 +302,7 @@ function donetask() {
         box2count.innerHTML = inprogrescount;
         three.innerHTML = inprogrescount;
       }
-
+ 
       tasks[index].status = "Completed";
       completcount++;
       box4count.innerHTML = completcount;

@@ -1,0 +1,849 @@
+@import url("./font.css");
+
+:root{
+  --M : "Manrope";
+  --I: "Inter";
+  --p:"Plus Jakarta Sans"
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  height: 100vh;
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: 20% 80%;
+  grid-template-rows: 11% minmax(0, 1fr);
+
+  grid-template-areas:
+    "left-div navbar"
+    "left-div center-functions";
+
+  overflow: hidden;
+}
+
+/* -----------------------------left-div */
+
+aside {
+ 
+  position: sticky;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background-color: crimson;
+  grid-area: left-div;
+}
+.top-fuction {
+  height: 70%;
+  width: 100%;
+  background-color: skyblue;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-logo {
+  height: 20%;
+  width: 100%;
+  background-color: rgb(20, 157, 211);
+  padding: 25px 25px 25px 25px;
+  display: flex;
+  gap: 10px;
+}
+.left-logo i {
+  font-size: 35px;
+}
+.left-logo > h2 {
+  font-family: "Inter";
+  font-weight: 500;
+  font-size: 28px;
+}
+.bottom-fuction {
+  height: 85%;
+  width: 100%;
+  background-color: burlywood;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+.left-all-function {
+  height: 85%;
+  width: 100%;
+  background-color: skyblue;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+}
+.f-0 {
+  height: 17%;
+  background-color: crimson;
+  border-radius: 10px;
+  padding: 15px 10px 10px 15px;
+  display: flex;
+  gap: 12px;
+  font-family: "Manrope";
+  font-weight: 300;
+  cursor: pointer;
+}
+.bottom-fuction p {
+  padding: 20px 15px 10px 15px;
+  font-size: 20px;
+}
+.f-0 > i {
+  font-size: 20px;
+}
+
+.bottom-btn {
+  height: 30%;
+  width: 100%;
+  background-color: lawngreen;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+
+  padding: 20px 20px 30px 20px;
+}
+
+.bottom-btn button {
+  padding: 13px;
+  cursor: pointer;
+  width: 14rem;
+  font-size: 17px;
+  font-family: "Inter";
+  border-radius: 15px;
+  border: none;
+  font-weight: 400;
+}
+
+.bottom-btn button:hover {
+  background-color: black;
+  color: white;
+  font-weight: 500;
+}
+.bottom-btn button:active {
+  cursor: pointer;
+  scale: 0.2;
+  transition: 2s ease-in all;
+}
+
+/*------------------------------ //navbar */
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: skyblue;
+  grid-area: navbar;
+  padding: 5px;
+}
+nav .greetuser {
+  height: 97%;
+  width: 40%;
+  background-color: crimson;
+  padding: 0px 10px 0px 10px;
+  line-height: 1.4;
+}
+.greetuser > h2 {
+  font-family: "Manrope";
+  font-weight: 500;
+}
+.greetuser > p {
+  font-family: "Plus Jakarta Sans";
+  font-size: 15px;
+}
+nav .userprofile {
+  height: 97%;
+  width: 35%;
+  background-color: crimson;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 20px;
+  padding: 0px 15px 0px 15px;
+}
+.userprofile img {
+  width: 15%;
+  border-radius: 50%;
+  height: 80%;
+  object-fit: cover;
+}
+.userprofile i {
+  background-color: burlywood;
+  padding: 10px;
+  font-size: 26px;
+  border-radius: 30px;
+}
+.center-functions {
+  background-color: burlywood;
+  grid-area: center-functions;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  overflow-y: auto;
+  position: relative;
+}
+.center-functions::-webkit-scrollbar {
+  display: none;
+}
+.financial-heading {
+  font-family: Manrope;
+  font-size: 15px;
+  padding: 19px;
+}
+.financial-detail {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 30%;
+  width: 100%;
+  background-color: skyblue;
+  gap: 25px;
+  flex-shrink: 0;
+}
+
+.left-detail {
+  height: 100%;
+  width: 50%;
+  background-color: crimson;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.left-top-detail {
+  height: 50%;
+  width: 65%;
+  background-color: cornflowerblue;
+  border-radius: 10px;
+display: flex;
+padding:5px;
+justify-content: space-between;
+
+gap: 5px;
+}
+.l-box1{
+  height: 100%;
+  width: 20%;
+  background-color: rosybrown;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+
+}
+.l-box1 p{
+  font-size: 15px;
+}
+.l-box1 >i{
+  font-size: 18px;
+}
+.l-box2 {
+  height: 100%;
+  width: 70%;
+  background-color: rosybrown;
+align-items: center;
+  display: flex;
+  justify-content: center;
+font-family: var(--M);
+letter-spacing: 1px;
+font-size: 18px;
+}
+.l-box2 h2{
+  
+}
+.l-box3 {
+  height: 30%;
+  width: 10%;
+  background-color: rosybrown;
+  text-align: center;
+padding: 2px;
+
+}
+.l-box3 i{
+font-size: 20px;
+
+
+}
+
+.left-bottom-detail {
+  height: 50%;
+  width: 65%;
+  background-color: cornflowerblue;
+  border-radius: 10px;
+  display: flex;
+  padding:5px;
+  justify-content: space-between;
+  
+  gap: 5px;
+  
+}
+.righ-detail {
+  height: 100%;
+  width: 50%;
+  background-color: crimson;
+  display: flex;
+  justify-content: end;
+  padding: 10px 40px 10px 10px;
+  gap: 15px;
+}
+.right-right-detail {
+  width: 45%;
+  height: 100%;
+  background-color: cornflowerblue;
+  border-radius: 10px;
+  padding: 5px ;
+  display: flex;
+flex-direction: column;
+gap: 5px ;
+
+}
+.r-box1{
+  height: 30%;
+  width: 100%;
+  background-color: burlywood;
+  display: flex;
+ 
+
+}
+.r-box1>h3{
+  font-size: 16px;
+  padding: 5px;
+  font-weight: var(--p);
+}
+.ri-bank-line{
+  font-size: 25px;
+  margin-right: 10px;
+}
+
+.r-box2{
+  height: 100%;
+  background-color: burlywood;
+  width: 100%;
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  font-family: var(--M);
+}
+.r-box3{
+  height:50%;
+  width: 100%;
+  display: flex;
+  background-color: burlywood;
+  padding: 5px;
+  
+  gap: 8px;
+  border-radius: 10px 10px 0px 0px;
+}
+.percentage-amount{
+  height: 100%;
+  width: 33%;
+  background-color: rosybrown;
+align-items: center;
+ display: flex;
+ justify-content: center;
+}
+.percentage-amount h1{
+  font-size: 35px;
+}
+.r-box3 p{
+  font-size: 13px;
+  text-wrap: wrap;
+}
+.right-left-detail {
+  width: 55%;
+  height: 100%;
+  background-color: skyblue;
+  border-radius: 10px;
+  position: relative;
+  display: flex ;
+  flex-direction: column;
+  gap: 6px;
+}
+.transcation-count{
+  height: 50%;
+  width: 100%;
+  background-color: rebeccapurple;
+  border-radius: 0px 0px 10px 10px;
+  display: flex;
+justify-content: space-between;
+  gap: 10px;
+  padding: 5px;
+
+}
+.transaction-count-main{
+  height: 100%;
+  width: 40%;
+  background-color: rosybrown;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+.transaction-count-main>h1{
+font-size: 40px;
+}
+
+.right-left-inner{
+  height: 100%;
+  width: 100%;
+  background-color: rgb(5, 39, 53);
+  border-radius: 10px;
+  display: none;
+}
+
+
+
+
+.graph-detail {
+  height: 60vh;
+  width: 100%;
+  background-color: crimson;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px 20px 40px;
+  gap: 20px;
+}
+
+.pie-chart {
+  height: 100%;
+  width: 40%;
+  background-color: blueviolet;
+  border-radius: 10px;
+}
+
+.bar-chart {
+  height: 100%;
+  width: 60%;
+  background-color: blueviolet;
+  border-radius: 10px;
+  padding:15px 20px 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  
+}
+.bar-canvas{
+  height: 100%;
+  width: 100%;
+  background-color: wheat;
+
+}
+.transaction-detail {
+  height: 100vh;
+  width: 100%;
+  background-color: crimson;
+  flex-shrink: 0;
+  padding: 20px 40px 20px 40px;
+  display: flex;
+ gap: 20px;
+ flex-direction: column;
+
+}
+
+.search-filter{
+height: 30%;
+width: 100%;
+background-color: skyblue;
+border-radius: 10px;
+flex-shrink: 0;
+padding: 15px;
+}
+.todo-financial-detail{
+  height:90vh ;
+  width: 100%;
+  background-color: skyblue;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 15px;
+
+}
+.search-filter-input{
+  width: 100%;
+  height: 60%;
+  background-color: crimson;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+}
+.search-filter-heading{
+  height: 40%;
+  width: 100%;
+  background-color: rosybrown ;
+  padding: 20px;
+  font-size: 17px;
+  font-family: var(--M);
+
+ 
+}
+.search-filter-input input{
+  outline: none;
+  font-size: 16px;
+  padding: 12px 25px 12px 25px;
+  width: 28%;
+  border-radius: 10px;
+  border: none;
+
+}
+.search-filter-input select{
+  outline: none;
+  font-size: 16px;
+  padding: 12px 25px 10px 12px;
+  width: 40%;
+  border-radius: 10px;
+  border: none;
+
+}
+
+.search-filter-input input::-webkit-search-cancel-button{
+  display: none;
+}
+.todo-financial-detail {
+  width: 100%;
+  overflow-y: scroll;
+}
+
+.todo-financial-detail table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+
+  
+}
+.todo-financial-detail::-webkit-scrollbar{
+  display: none;
+}
+/* Header */
+
+.todo-financial-detail thead {
+  background: #171717;
+  color: white;
+
+
+}
+
+.todo-financial-detail th {
+  padding: 16px 20px;
+  text-align: left;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.todo-financial-detail tbody{
+  position: relative;
+
+}
+/* Table Row */
+
+.todo-financial-detail tbody tr {
+  border-bottom: 1px solid #e5e5e5;
+  transition: 0.2s ease;
+}
+
+.todo-financial-detail tbody tr:hover {
+  background: #f8f8f8;
+}
+
+.todo-financial-detail td {
+  padding: 16px 20px;
+  font-size: 14px;
+  color: #222;
+}
+
+/* Date */
+
+.date-time {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.date-time span {
+  font-weight: 500;
+}
+
+.date-time small {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Description */
+
+.description {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.description > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.description small {
+  font-size: 11px;
+  color: #999;
+}
+
+.description span {
+  font-weight: 500;
+}
+
+/* User Icon */
+
+.user-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #202020;
+  color: white;
+
+  font-weight: 600;
+}
+
+/* Amount */
+
+.amount {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Actions */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.actions button {
+  width: 34px;
+  height: 34px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #f1f1f1;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.actions button:hover {
+  background: #e5e5e5;
+  transform: translateY(-2px);
+}
+.formopen {
+  height: 100vh;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.312);
+
+ position: fixed;
+  top: 0;
+  left: 0;
+
+  display: none;
+  align-items: center;
+  justify-content: center;
+ 
+}
+
+form{
+  height: 67%;
+  width: 27%;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+  gap: 12px;
+
+}
+
+.fromheading{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0px 17px 0px;
+  font-size: 17px;
+  font-family:var(--p);
+  
+}
+form p{
+  padding-bottom: 8px;
+  font-size: 15px;
+}
+.cross{
+  font-size: 20px;
+  color: #999;
+}
+.cross:hover{
+  color: black;
+  scale: 1.1;
+  transition: ease 0.4s all;
+}
+
+/* .type-inp p{
+ padding-bottom: 10px;
+} */
+
+.type-inp select{
+font-size: 14px;
+padding: 10px 15px 10px 15px;
+width: 100%;
+outline: none;
+border-radius: 10px;
+}
+
+
+/* .description-from p{
+  padding-bottom: 10px;
+} */
+.description-from input{
+  font-size: 14px;
+  padding: 10px 15px 10px 15px;
+  width: 100%;
+  outline: none;
+  border-radius: 10px;
+border: 1px black solid;
+}
+.amount-date{
+  display: flex;
+  gap: 10px;
+ 
+}
+.amount-form input{
+  font-size: 14px;
+  padding: 10px 15px 10px 15px;
+  width:85%;
+  outline: none;
+  border-radius: 10px;
+border: 1px black solid;
+}
+.date-from input{
+  font-size: 14px;
+  padding: 10px 15px 10px 15px;
+  width: 100%;
+  outline: none;
+  border-radius: 10px;
+border: 1px black solid;
+}
+.category select{
+  font-size: 14px;
+  padding: 10px 15px 10px 15px;
+  width: 100%;
+  outline: none;
+  border-radius: 10px;
+border: 1px black solid;
+}
+
+
+form>button{
+  padding: 10px 15px 10px 15px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: var(--p);
+  border: none;
+  background-color: black;
+  color: white;
+  position: relative;
+top: 5%;
+}
+
+.setting-div{
+height: 300%;
+width: 100%;
+  background-color: rgb(255, 255, 255);
+  display: none;
+  flex-direction: column;
+gap: 20px;
+padding: 35px;
+position: absolute;
+
+}
+
+.profil-detail{
+  height: 14%;
+  width: 70%;
+  background-color: crimson;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  align-items: start;
+  gap: 15px;
+  position: relative;
+
+}
+.profile-fuctions{
+  height: 45%;
+  width: 100%;
+  background-color: burlywood;
+  display: flex;
+  gap: 20px;
+
+}
+.profile-fuctions p{
+  padding-bottom: 8px;
+  font-size: 15px;
+}
+
+.change-username input{
+  font-size: 14px;
+  padding: 10px 15px 10px 15px;
+width: 300px;
+  outline: none;
+  border-radius: 10px;
+border: 1px black solid;
+}
+.change-currancy select{
+  font-size: 14px;
+  padding: 10px 15px 10px 15px;
+width: 350px;
+  outline: none;
+  border-radius: 10px;
+border: 1px black solid; 
+}
+.profil-detail button{
+  position: absolute;
+  bottom: 10%;
+  padding: 12px 17px 12px 17px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-family: var(--p);
+  border: none;
+  background-color: black;
+  color: white;
+
+}

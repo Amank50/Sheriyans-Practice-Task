@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FinTrack Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+    integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+  <main>
+    <nav class="navbar">
+      <div class="greetuser">
+        <h2>Wellcome, Aman</h2>
+        <p>Effortless mange your finace real time insights</p>
+      </div>
+      <div class="userprofile">
+        <img src="./Dom Project-A2/assert/profile.jpg" alt="">
+
+        <i class="ri-logout-box-r-line"></i>
+
+
+
+      </div>
+    </nav>
+
+    <aside class="left-div">
+      <div class="top-fuction">
+        <div class="left-logo">
+          <i class="ri-stack-fill"></i>
+          <h2>FinTrack Pro</h2>
+        </div>
+        <div class="bottom-fuction">
+          <p>Main Menu</p>
+          <div class="left-all-function">
+            <div class="dashbord f-0">
+              <i class="ri-dashboard-fill"></i>
+              <h3>Dashbord</h3>
+            </div>
+            <div class="Transaction f-0">
+              <i class="ri-bar-chart-box-ai-line"></i>
+              <h3>All Transaction</h3>
+            </div>
+            <div class="setting f-0">
+              <i class="ri-settings-4-fill"></i>
+              <h3>Setting</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="bottom-btn">
+        <button class="openbtn">Add Task +</button>
+      </div>
+    </aside>
+
+
+    <div class="center-functions">
+
+      <div class="financial-heading">
+        <h1>Financial insights Dashbord</h1>
+      </div>
+      <div class="financial-detail">
+        <div class="left-detail">
+          <div class="left-top-detail">
+            <div class="l-box1">
+              <p>Total Income </p>
+              <i class="ri-arrow-up-long-line uparrow"></i>
+            </div>
+            <div class="l-box2">
+              <h1 class="total-income">$000.00</h1>
+            </div>
+            <div class="l-box3">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </div>
+          </div>
+          <div class="left-bottom-detail">
+            <div class="l-box1">
+              <p>Total Expense </p>
+              <i class="ri-arrow-down-long-line"></i>
+            </div>
+            <div class="l-box2">
+              <h1 class="total-expense">$000.00</h1>
+            </div>
+            <div class="l-box3">
+              <i class="fa-solid fa-arrow-trend-down"></i>
+            </div>
+          </div>
+        </div>
+        <div class="righ-detail">
+          <div class="right-right-detail">
+            <div class="r-box1">
+          <h3><i class="ri-bank-line"></i>Available Blance</h3>
+            </div>
+            <div class="r-box2">
+              <h1 class="total-balance">$000.00</h1>
+            </div>
+          
+          </div>
+          <div class="right-left-detail">
+            <div class="right-left-inner"></div>
+            <div class="r-box3">
+              <div class="percentage-amount">
+                <h1>30%</h1>
+              </div>
+              <p>Totoal icome precent outof spend</p>
+            </div>
+            <div class="transcation-count">
+              <p>Total Transaction</p>
+              <div class="transaction-count-main">
+              <h1 class="count">0</h1>
+              </div>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+
+      <div class="graph-detail">
+        <div class="pie-chart"></div>
+        <div class="bar-chart">
+          <h2>Cash Flow Bar chart</h2>
+          <canvas class="bar-canvas">
+
+          </canvas>
+        </div>
+      </div>
+
+      <div class="transaction-detail">
+        <div class="search-filter">
+          <div class="search-filter-heading">
+            <h2>All Transaction</h2>
+          </div>
+          <div class="search-filter-input">
+            <input type="search" placeholder="Search" class="inp1">
+            <select name="menu" id="">
+              <option value="">All Transaction</option>
+              <option value="">Income Only</option>
+              <option value="">Salary Only</option>
+            
+            </select>
+          </div>
+        </div>
+
+        <div class="todo-financial-detail">
+          <table>
+            <thead>
+              <tr>
+                <th>DATE</th>
+                <th>DESCRIPTION</th>
+                <th>CATEGORY</th>
+                <th>AMOUNT</th>
+                <th>ACTIONS</th>
+              </tr>
+            </thead>
+
+            <tbody class="tbodytable">
+              <tr>
+<!-- 
+                <td>
+                  <div class="date-time">
+                    <span>Feb 13, 2025</span>
+                    <small>09:30 AM</small>
+                  </div>
+                </td>
+
+                <td>
+                  <div class="description">
+                    <div class="user-icon">D</div>
+
+                    <div>
+                      <small>Subscription</small>
+                      <span>Disney</span>
+                    </div>
+                  </div>
+                </td>
+
+                <td>
+                  Subscriptions
+                </td>
+
+                <td class="amount">
+                  $50.54
+                </td>
+
+                <td>
+                  <div class="actions">
+                    <button>✏️</button>
+                    <button>🗑️</button>
+                  </div>
+                </td> -->
+
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+      </div>
+
+      <div class="setting-div">
+        <div class="setting-top-heading">
+          <h2>Setting</h2>
+          <p>Mange your account profile and app formating</p>
+        </div>
+
+        <div class="profil-detail">
+          <h2>Profile Details</h2>
+
+          <div class="profile-fuctions">
+            <div class="change-username">
+              <p>Change Username</p>
+              <input type="text" name="" id="" placeholder="Change UserName">
+            </div>
+            <div class="change-currancy">
+              <p>Change Currency</p>
+              <select name="currency chage" id="">
+                <option value="">$</option>
+                <option value="">$</option>
+                <option value="">$</option>
+                <option value="">$</option>
+                <option value="">$</option>
+
+              </select>
+            </div>
+          </div>
+          <button>Save changes</button>
+        </div>
+
+      </div>
+
+
+
+
+      <div class="formopen">
+        <form action="">
+          <div class="fromheading">
+            <h3>Add Transaction</h3>
+            <i class="ri-close-line cross"></i>
+          </div>
+          <div class="type-inp">
+            <p>Type </p>
+            <select name="formoption" id="">
+              <option value="Expense">Expense</option>
+              <option value="Income">Income</option>
+            </select>
+          </div>
+          <div class="description-from">
+            <p>Description</p>
+            <input type="text" name="" id="" placeholder="e.g Amazone Flipkart Myntra ">
+          </div>
+          <div class="amount-date">
+            <div class="amount-form">
+              <p>amount</p>
+              <input type="number">
+            </div>
+            <div class="date-from">
+              <p>Date</p>
+              <input type="date" name="" id="">
+            </div>
+
+          </div>
+          <div class="category">
+            <p>Category</p>
+            <select name="category">
+              <option value="" disabled selected>Select a category</option>
+              <option value="food">Food & Dining</option>
+              <option value="shopping">Shopping</option>
+              <option value="recharge">Recharge & Bills</option>
+              <option value="petrol">Petrol & Auto</option>
+              <option value="utilities">Utilities</option>
+              <option value="salary">Salary</option>
+              <option value="entertainment">Entertainment</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <button id="">Save Transaction</button>
+        </form>
+      </div>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <script  src="script.js"></script>
+  <script type="module" src="graph.js"></script>
+</body>
+
+</html>
