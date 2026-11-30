@@ -87,7 +87,7 @@ function Shop() {
               onClick={() => 
               {
               
-                navigate(`/single/${val.id}`)
+                navigate(`/main/single/${val.id}`)
               }}
             >
               <div className="h-[295px] bg-white relative flex items-center justify-center p-7">
