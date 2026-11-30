@@ -143,7 +143,8 @@ function Shop() {
                   </button>
                 </div>
               </div>
-            </div>
+              </div>
+          ))}
         </div>
       </div>
     </>
